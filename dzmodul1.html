@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaTag Mini — Розумний трекер для твоїх речей</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f7fb;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #0284c7, #0369a1);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+        }
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #f59e0b;
+            color: #fff;
+            padding: 14px 32px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: transform 0.2s, background-color 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #d97706;
+            transform: translateY(-3px);
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #0f172a;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card h3 {
+            color: #0284c7;
+            margin-bottom: 12px;
+            font-size: 1.3rem;
+        }
+        .steps {
+            background-color: #e0f2fe;
+            padding: 60px 20px;
+        }
+        .step-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .step {
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+            padding: 20px;
+        }
+        .step-num {
+            display: inline-block;
+            width: 45px;
+            height: 45px;
+            line-height: 45px;
+            background-color: #0284c7;
+            color: white;
+            font-weight: bold;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+        .order-box {
+            background: white;
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 35px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+        .order-box input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #0f172a;
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>AquaTag Mini</h1>
+        <p>Більше ніяких загублених ключів, рюкзаків чи спорядження. Знаходь важливі речі за лічені секунди в будь-яку погоду.</p>
+        <a href="#order" class="btn">Замовити зараз — 499 грн</a>
+    </header>
+
+    <section class="container">
+        <h2>Чому обирають AquaTag Mini?</h2>
+        <div class="features">
+            <div class="card">
+                <h3>💧 Захист від води IP68</h3>
+                <p>Не боїться дощу, бруду та падіння у воду. Ідеально підходить для подорожей, спорту та активного відпочинку.</p>
+            </div>
+            <div class="card">
+                <h3>🔊 Гучний сигнал 95 дБ</h3>
+                <p>Натисни кнопку в додатку, і брелок подасть гучний звук, який легко почути навіть із-під диванних подушок або в рюкзаку.</p>
+            </div>
+            <div class="card">
+                <h3>🔋 1.5 року без підзарядки</h3>
+                <p>Працює від стандартної батарейки CR2032, яку легко замінити самостійно за 10 секунд. Сумісний з Android та iOS.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="steps">
+        <h2>Як це працює?</h2>
+        <div class="step-list">
+            <div class="step">
+                <div class="step-num">1</div>
+                <h3>Прикріпи</h3>
+                <p>Повісь легкий брелок на ключі, сумку, пенал або спорядження.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">2</div>
+                <h3>Підключи</h3>
+                <p>З'єднай трекер зі смартфоном через Bluetooth за 5 секунд.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">3</div>
+                <h3>Знаходь</h3>
+                <p>Відстежуй місцезнаходження на карті або вмикай звуковий пошук.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" id="order">
+        <div class="order-box">
+            <h2>Оформити передзамовлення</h2>
+            <p style="margin-bottom: 15px; color: #64748b;">Залиш контакти, і ми надішлемо AquaTag Mini зі знижкою 20%!</p>
+            <form onsubmit="alert('Дякуємо! Ваше замовлення прийнято.'); return false;">
+                <input type="text" placeholder="Ваше ім'я" required>
+                <input type="tel" placeholder="Номер телефону" required>
+                <button type="submit" class="btn" style="width: 100%; margin-top: 10px;">Отримати зі знижкою</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 AquaTag Project. Навчальний проєкт-продукт.
+    </footer>
+
+</body>
+</html>
